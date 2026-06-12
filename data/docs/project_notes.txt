@@ -1,0 +1,5 @@
+Mini Agent Runtime MVP 使用 CLI 作为交互入口。
+
+项目使用 JSON 文件保存 session、todo 和 trace 数据。todo 工具支持 create、get、list 和 update 操作，可以演示跨轮次状态维护。
+
+read_docs 工具用于读取 data/docs/ 目录中的本地说明文档，不接入外部搜索 API，也不使用向量数据库。

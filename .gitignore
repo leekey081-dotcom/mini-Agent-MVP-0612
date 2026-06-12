@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+data_test_*/
+.pytest_cache/
+
+# Runtime data is generated locally.
+data/*.json
+!data/*.example.json
+!data/.gitkeep
